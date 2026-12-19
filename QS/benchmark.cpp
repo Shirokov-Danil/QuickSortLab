@@ -75,7 +75,7 @@ double measure(SortFn sort_fn, std::vector<int>& a) {
 
 int main() {
     const std::vector<int> sizes = { 10000, 1000000, 100000000 };
-    const int RUNS = 2;
+    const int RUNS = 5;
     std::mt19937 gen(42);
 
     std::cout << "Parlay worker threads: " << parlay::num_workers() << "\n\n";
